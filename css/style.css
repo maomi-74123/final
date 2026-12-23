@@ -294,6 +294,13 @@ main h2::before {
   background: var(--bg-alt);
 }
 
+/* 深藍底的結論區：標籤、標題、核心結論用白色 */
+.block--alt .label,
+.block--alt h2,
+.block--alt .takeaway {
+  color: #fff;
+}
+
 .block-inner {
   max-width: var(--max-text);
   margin: 0 auto;
@@ -321,9 +328,13 @@ main h2::before {
   padding: 16px 20px;
 }
 
+.next-steps li {
+  color: var(--ink); /* 淺色卡片配深藍字 */
+}
+
 .next-steps strong {
   display: block;
-  color: var(--accent);
+  color: var(--ink);
 }
 
 .sources {
