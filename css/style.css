@@ -24,12 +24,12 @@
 
 /* ✏️ 顏色與字體：先決定一個強調色，其他盡量用灰階 */
 :root {
-  --ink: #6389b8;
+  --ink: #325989;
   --ink-soft: #5b636d;
   --bg: #bcd9e5;
   --bg-alt: #f5f6f8;
   --line: #d8dde3;
-  --accent: #2d2a8c;
+  --accent: #ffffff;
   --radius: 10px;
   --max-text: 680px;
   --font: "Taiwan Pearl", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
