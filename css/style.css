@@ -407,22 +407,22 @@ a {
   font-family: inherit;
   font-size: 13px;
   font-weight: 700;
-  color: var(--ink-soft);
+  color: #fff; /* 深藍底配白字 */
   background: var(--bg-alt);
-  border: 1px solid var(--line);
+  border: 1px solid var(--bg-alt);
   border-radius: 999px;
   padding: 4px 14px;
   transition: background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 
 .progress-dot:hover {
-  border-color: var(--ink-soft);
+  border-color: #fff;
 }
 
 .progress-dot.is-active {
   background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
+  border-color: var(--bg-alt);
+  color: var(--bg-alt); /* 白底配深藍字 */
 }
 
 /* 三張圖疊在同一個位置，只顯示目前這一張 */
