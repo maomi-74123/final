@@ -101,7 +101,7 @@ main h2::before {
 .label {
   font-size: 14px;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--ink); /* 跟大標題同色 */
   letter-spacing: 0.06em;
   margin-bottom: 0.4em;
 }
@@ -427,7 +427,7 @@ main h2::before {
 .chart-kicker {
   font-size: 14px;
   font-weight: 700;
-  color: var(--ink-soft);
+  color: var(--ink); /* 跟大標題同色 */
   margin-bottom: 8px;
 }
 
