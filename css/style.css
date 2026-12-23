@@ -245,6 +245,10 @@ a {
   display: inline-block;
   margin-top: 32px;
   color: rgba(255, 255, 255, 0.8);
+  /* ✏️ 白色 30% 透明的長方形底色；padding 是色塊比文字多出來的上下、左右空間 */
+  background: rgba(255, 255, 255, 0.3);
+  padding: 8px 20px;
+  border-radius: 4px; /* 想要完全直角就改成 0 */
 }
 
 /* 圖片來源標示 */
