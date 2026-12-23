@@ -6,6 +6,22 @@
      手機   767px 以下 ：圖表固定在上方，文字卡片在下方捲動
    ============================================================ */
 
+/* ---------- 字型：台灣圓體（已用 tools/subset_fonts.py 縮小） ---------- */
+/* 網頁文字改過後要重新執行那個程式，不然新加的字會顯示成系統字型 */
+@font-face {
+  font-family: "Taiwan Pearl";
+  src: url("../fonts/TaiwanPearl-Regular.woff2") format("woff2");
+  font-weight: 100 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Taiwan Pearl";
+  src: url("../fonts/TaiwanPearl-SemiBold.woff2") format("woff2");
+  font-weight: 600 900;
+  font-display: swap;
+}
+
 /* ✏️ 顏色與字體：先決定一個強調色，其他盡量用灰階 */
 :root {
   --ink: #6389b8;
@@ -16,7 +32,7 @@
   --accent: #2d2a8c;
   --radius: 10px;
   --max-text: 680px;
-  --font: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font: "Taiwan Pearl", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
 }
 
 /* ---------- 基本設定 ---------- */
@@ -39,6 +55,17 @@ body {
   font-size: 18px;
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
+}
+
+/* ✏️ 游標：星星圖片，「16 16」是點擊位置（星星中心）；圖片載入失敗時用一般箭頭/手指 */
+html {
+  cursor: url("../images/cursor-star.png") 16 16, auto;
+}
+
+a,
+button,
+.progress-dot {
+  cursor: url("../images/cursor-star.png") 16 16, pointer;
 }
 
 h1,
@@ -336,7 +363,6 @@ a {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 4px 14px;
-  cursor: pointer;
   transition: background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 
