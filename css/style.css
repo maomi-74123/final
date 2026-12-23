@@ -537,6 +537,15 @@ a {
   opacity: 1;
 }
 
+/* 文字卡片裡的 No.1～No.3 排名 */
+.rank-list {
+  margin: 0.6em 0 0.4em 1.4em;
+}
+
+.rank-list li + li {
+  margin-top: 0.3em;
+}
+
 .transition {
   margin-top: 1.2em;
   padding-top: 1em;
