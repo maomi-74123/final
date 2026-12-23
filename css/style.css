@@ -96,19 +96,8 @@ a {
 }
 
 .star-deco img {
-  width: 28px; /* ✏️ 星星大小 */
+  width: 60px; /* ✏️ 星星大小 */
   height: auto;
-  animation: twinkle 2.4s ease-in-out infinite;
-}
-
-.star-deco img:nth-child(2) {
-  width: 20px;
-  animation-delay: 0.8s;
-}
-
-.star-deco img:nth-child(3) {
-  width: 14px;
-  animation-delay: 1.6s;
 }
 
 @keyframes twinkle {
