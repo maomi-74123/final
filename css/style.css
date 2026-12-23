@@ -291,7 +291,8 @@ main h2::before {
 }
 
 .block--alt {
-  background: var(--bg-alt);
+  /* ✏️ 星星點點背景：圖磚 160px，數字越大星星越稀疏 */
+  background: url("../images/star-dots.png") 0 0 / 160px 160px repeat, var(--bg-alt);
 }
 
 /* 深藍底的結論區：標籤、標題、核心結論用白色 */
@@ -330,6 +331,18 @@ main h2::before {
 
 .next-steps li {
   color: var(--ink); /* 淺色卡片配深藍字 */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 滑鼠移上去：卡片放大、浮起、出現陰影 */
+.next-steps li:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .next-steps li { transition: none; }
+  .next-steps li:hover { transform: none; }
 }
 
 .next-steps strong {
