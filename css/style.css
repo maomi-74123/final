@@ -87,26 +87,15 @@ a {
   color: inherit;
 }
 
-/* 星星裝飾：三顆大小不同、輪流閃爍 */
-.star-deco {
-  display: flex;
-  align-items: flex-end;
-  gap: 6px;
-  margin-bottom: 0.6em;
-}
-
-.star-deco img {
-  width: 60px; /* ✏️ 星星大小 */
-  height: auto;
-}
-
-@keyframes twinkle {
-  0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
-  50% { transform: scale(0.8) rotate(-12deg); opacity: 0.6; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .star-deco img { animation: none; }
+/* 星星裝飾：每個內文大標題（h2）前面自動加一顆星 */
+main h2::before {
+  content: "";
+  display: inline-block;
+  width: 1.3em; /* ✏️ 星星大小（1em = 標題字的大小） */
+  height: 1.3em;
+  margin-right: 0.3em;
+  vertical-align: -0.25em; /* 讓星星跟文字對齊，數字越負越往下 */
+  background: url("../images/star.png") center / contain no-repeat;
 }
 
 .label {
