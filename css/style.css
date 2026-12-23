@@ -223,6 +223,18 @@ a {
   margin-top: 0.3em;
 }
 
+/* 標題放大鏡效果（js/magnify.js） */
+.magnify-char {
+  display: inline-block;
+  transform-origin: 50% 85%; /* 從字的下方往上長，不會往下擠到小標 */
+  will-change: transform;
+}
+
+.magnify.is-magnify {
+  white-space: nowrap; /* 放大時旁邊的字被推開，不讓它跳到第二行 */
+  max-width: none;
+}
+
 .hero--image .hero-sub {
   color: rgba(255, 255, 255, 0.88);
   max-width: 32em;
