@@ -87,6 +87,39 @@ a {
   color: inherit;
 }
 
+/* 星星裝飾：三顆大小不同、輪流閃爍 */
+.star-deco {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  margin-bottom: 0.6em;
+}
+
+.star-deco img {
+  width: 28px; /* ✏️ 星星大小 */
+  height: auto;
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+
+.star-deco img:nth-child(2) {
+  width: 20px;
+  animation-delay: 0.8s;
+}
+
+.star-deco img:nth-child(3) {
+  width: 14px;
+  animation-delay: 1.6s;
+}
+
+@keyframes twinkle {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+  50% { transform: scale(0.8) rotate(-12deg); opacity: 0.6; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star-deco img { animation: none; }
+}
+
 .label {
   font-size: 14px;
   font-weight: 700;
